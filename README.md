@@ -1,2 +1,2 @@
 # Final-programaci-n
-Evalución final inventario tienda de maquillaje 
+Evaluación final inventario tienda de maquillaje 
